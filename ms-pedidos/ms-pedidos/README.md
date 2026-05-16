@@ -108,4 +108,4 @@ Despliegue en Render
 
 Microservicio desplegado usando Render.
 
-URL pública:
+URL pública:https://ms-pedidos-vy7z.onrender.com/api/pedidos
